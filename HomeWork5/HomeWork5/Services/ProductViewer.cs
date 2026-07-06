@@ -18,7 +18,7 @@ namespace HomeWork5.Services
         {
             var products = dataSource.GetProducts();
 
-            Console.WriteLine("-- Product List --");
+            Console.WriteLine("--- Product List --");
 
             foreach (var product in products)
             {
